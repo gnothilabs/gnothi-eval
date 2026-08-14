@@ -57,7 +57,7 @@ baseline("mmlu")                    # 0.84,回归对比基准
 ## 品牌
 
 格物(Gewu),出自《大学》:"致知在格物"。Gnothi,出自德尔斐神庙:"Gnothi seauton"。
-官网 [gnothi.cn](https://gnothi.cn) · 品牌手册见 gnothi-brand 工作区。
+官网 [gnothi.cn](https://gnothi.cn) · 国际站 [gnothione.com](https://gnothione.com) · 品牌手册见 gnothi-brand 工作区。
 
 ## License
 
