@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gnothi-eval"
+version = "0.2.0"
+description = "Gnothi (格物) — an evaluation core for agents, built on lm-evaluation-harness with a DeepSeek logprobs adapter."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Gnothi Labs" }]
+keywords = ["llm", "evaluation", "deepseek", "harness", "agent"]
+dependencies = ["lm-eval>=0.4.12"]
+
+[project.optional-dependencies]
+dev = ["build", "twine"]
+
+[tool.setuptools]
+packages = ["gnothi"]
